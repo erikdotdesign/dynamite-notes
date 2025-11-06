@@ -1,36 +1,40 @@
-Below are the steps to get your widget running. You can also find instructions at:
+# dynamite-notes
 
-https://www.figma.com/widget-docs/setup-guide/
+> Gosh! Take some freakin’ notes already.
 
-This widget template uses TypeScript and NPM, two standard tools in creating JavaScript applications.
+**dynamite-notes** is a *Napoleon Dynamite–inspired notes widget* for Figma.  
+Write down your wildest dreams, your sweet dance moves, or just your grocery list for tots — all on a skeuomorphic notebook page that looks like it was ripped straight from Napoleon’s Trapper Keeper.
 
-First, download Node.js which comes with NPM. This will allow you to install TypeScript and other
-libraries. You can find the download link here:
+## Features
 
-https://nodejs.org/en/download/
+- **Skeuomorphic Notebook Page** — Looks real enough for Deb to sell door-to-door.  
+- **Customizable Title & Notes** — Add your own text, quotes, or sweet poetry.  
+- **Doodles!** — Pick one of four masterpieces:
+  - `liger` — “It’s like a lion and a tiger mixed… bred for its skills in magic.”  
+  - `unicorn` — For when you’re feelin’ extra majestic.  
+  - `trisha` — She drew you a picture, so you kinda have to include it.  
+  - `none` — No doodles. Just business.  
+- **Color Options** — Choose your page vibe:
+  - `Whole Milk White`  
+  - `Vote for Pedro Blue` 
+  - `Liger Blood Red` 
+  - `Tot Grease Yellow` 
+  - `Tina’s Field Green` 
 
-Next, install TypeScript, esbuild and the latest type definitions by running:
+## Usage
 
-npm install
+1. Drop the **dynamite-notes** widget into your Figma file.  
+2. Type something inspirational (like “Follow your heart, that’s what I do”).  
+3. Choose your doodle and page color.  
+4. Bask in your note-taking glory.  
 
-If you are familiar with JavaScript, TypeScript will look very familiar. In fact, valid JavaScript code
-is already valid Typescript code.
+## Pro Tips
 
-TypeScript adds type annotations to variables. This allows code editors such as Visual Studio Code
-to provide information about the Figma API while you are writing code, as well as help catch bugs
-you previously didn't notice.
+- Pair it with a **retro lined background** for max ‘04 energy.  
+- Works great for writing down *skills you wish you had* (like nunchuck skills, bow hunting skills, computer hacking skills).  
+- If your design team doesn’t appreciate it, just tell them they’re *flippin’ idiots*.  
 
-For more information, visit https://www.typescriptlang.org/
+## Credits
 
-Using TypeScript requires a compiler to convert TypeScript (widget-src/code.tsx) into JavaScript (dist/code.js)
-for the browser to run. We use esbuild to do this for us.
-
-We recommend writing TypeScript code using Visual Studio code:
-
-1. Download Visual Studio Code if you haven't already: https://code.visualstudio.com/.
-2. Open this directory in Visual Studio Code.
-3. Compile TypeScript to JavaScript: Run the "Terminal > Run Build Task..." menu item,
-   then select "npm: watch". You will have to do this again every time
-   you reopen Visual Studio Code.
-
-That's it! Visual Studio Code will regenerate the JavaScript file every time you save.
+Created by someone who still believes in **ligers** and **tater tots**.  
+Dedicated to Uncle Rico’s van, wherever it may be.  
