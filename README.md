@@ -5,6 +5,8 @@
 **dynamite-notes** is a *Napoleon Dynamite–inspired notes widget* for Figma.  
 Write down your wildest dreams, your sweet dance moves, or just your grocery list for tots — all on a skeuomorphic notebook page that looks like it was ripped straight from Napoleon’s Trapper Keeper.
 
+![Screenshot](dynamite-notes-cover.png)
+
 ## Features
 
 - **Skeuomorphic Notebook Page** — Looks real enough for Deb to sell door-to-door.  
