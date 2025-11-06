@@ -3,7 +3,7 @@ import { Doodle, Page } from "./Page";
 const { widget } = figma;
 const { usePropertyMenu } = widget;
 
-const BACKGROUND_COLORS = [{color: "#f8f8f8", name: "White"}, {color: "#D7E3FC", name: "Blue"}, {color: "#FEDCDC", name: "Red"}, {color: "#FCFCA6", name: "Yellow"}, {color: "#D8F3DC", name: "Green"}];
+const BACKGROUND_COLORS = [{color: "#f8f8f8", name: "Whole Milk"}, {color: "#D7E3FC", name: "Vote for Pedro"}, {color: "#FEDCDC", name: "Liger Blood"}, {color: "#FCFCA6", name: "Tot Grease"}, {color: "#D8F3DC", name: "Tina's Field"}];
 const DOODLES = [{name: "Liger", value: "liger"}, {name: "Trisha", value: "trisha"}, {name: "Unicorn", value: "unicorn"}, {name: "None", value: "none"}];
 
 const useDynamitePropertyMenu = ({
