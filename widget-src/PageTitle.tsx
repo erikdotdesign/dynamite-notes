@@ -18,7 +18,7 @@ const PageTitle = ({
       <Input
         value={title}
         width="fill-parent"
-        placeholder="Add a title..."
+        placeholder="Add a title...gosh!"
         onTextEditEnd={(e) => onTextEditEnd(e.characters)}
         fontSize={72}
         lineHeight={88}

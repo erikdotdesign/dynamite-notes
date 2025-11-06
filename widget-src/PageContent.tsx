@@ -18,7 +18,7 @@ const PageContent = ({
         value={content}
         width="fill-parent"
         height="fill-parent"
-        placeholder="Add some notes..."
+        placeholder="Your notes go here, duh."
         onTextEditEnd={(e) => onTextEditEnd(e.characters)}
         fontSize={40}
         lineHeight={68}
