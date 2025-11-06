@@ -1,4 +1,5 @@
 import PageDoodle from "./PageDoodle";
+import PageStars from "./PageStars"
 import PageBackground from "./PageBackground";
 import PageTitle from "./PageTitle";
 import PageContent from "./PageContent";
@@ -29,6 +30,7 @@ const Page = ({
         pageColor={page.color} />
       <PageDoodle
         doodle={page.doodle} />
+      <PageStars />
       <AutoLayout
         direction="vertical"
         width="fill-parent"
