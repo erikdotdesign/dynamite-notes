@@ -7,11 +7,13 @@ import PageContent from "./PageContent";
 const { widget } = figma;
 const { AutoLayout } = widget;
 
+export type Doodle = "liger" | "trisha" | "unicorn" | "none";
+
 export type Page = {
   title: string;
   content: string;
   color: string;
-  doodle: "liger" | "trisha" | "none";
+  doodle: Doodle;
 }
 
 const Page = ({

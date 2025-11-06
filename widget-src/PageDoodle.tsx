@@ -1,6 +1,7 @@
 import TrishaSVG from "./TrishaSVG";
 import LigerSVG from "./LigerSVG";
 import UnicornSVG from "./UnicornSVG";
+import { Doodle } from "./Page";
 
 const { widget } = figma;
 const { AutoLayout } = widget;
@@ -8,7 +9,7 @@ const { AutoLayout } = widget;
 const PageDoodle = ({
   doodle
 }: {
-  doodle: "liger" | "trisha" | "unicorn" | "none";
+  doodle: Doodle;
 }) => {
   switch(doodle) {
     case "liger":
